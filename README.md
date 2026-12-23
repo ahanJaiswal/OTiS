@@ -1,10 +1,10 @@
-## My contributions — Ahan Jaiswal
+## Project overview & my contributions — Ahan Jaiswal
 
-I developed OTiS with Madhav in the [original repository](https://github.com/MadhavAnnachi/OTiS). My contributions included:
+OTiS was built as a team hackathon project. As part of that team, my contributions focused on:
 
 - Originating the hackathon project idea.
 - Leading the mathematical and physical reasoning behind the simulator and neural network, including understanding the equations and concepts underpinning the project.
-- Implementing the physics reasoning while training the model through our tech stack
+- Implementing the physics reasoning integrated with the team's tech stack (neural-network training was handled by a teammate as part of our division of work).
 - Contributing substantially to the UI design.
 
 ---
@@ -184,9 +184,6 @@ These train and benchmark the Rocket preset from the command line. For other par
 ```
 
 
-## Contributors
+## Collaboration
 
-- [@ahanJaiswal](https://github.com/ahanJaiswal) — originated the hackathon idea, led the mathematical and physical reasoning behind the simulator and neural network, and contributed substantially to UI design.
-- [@MadhavAnnachi](https://github.com/MadhavAnnachi) — carried out neural network training as part of the team’s division of work.
-
-Development included in-person collaboration on shared machines, so commit authorship does not fully reflect individual contributions. These descriptions highlight the division of work rather than exhaustively listing each person’s contributions.
+OTiS was built collaboratively as a team project with a clear division of work (for example, physics reasoning and UI design alongside neural-network training). Development included in-person collaboration on shared machines, so commit authorship does not fully reflect individual contributions.
